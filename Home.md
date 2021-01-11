@@ -1,0 +1,2 @@
+Welcome to the i-am-new-to-coding-and-such-plz-help-me-out wiki!
+plz help me I rlly need help with learning code and I need some good software to use that will give suggestions of what to write and cmds to write so I don't mess up like visual studio
